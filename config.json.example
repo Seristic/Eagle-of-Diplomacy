@@ -1,0 +1,9 @@
+{
+  "DISCORD_TOKEN": "your-discord-bot-token",
+  "CLIENT_ID": "your-client-id",
+  "DEV_GUILD_ID": "your-dev-guild-id",
+  "BOT_OWNER_ID": "your-id",
+  "DATABASE_URL": "your-database-url",
+  "WEBHOOK_URL": "https://discord.com/api/webhooks/1409552647769554974/t6RLVMrM5GHDhRktCqwVSgMNfQhOYci9ruYqDRPZRoCQRs5J6NRJem9TvafOMDtvYT18",
+  "AUTO_RELOAD_ENABLED": true
+}

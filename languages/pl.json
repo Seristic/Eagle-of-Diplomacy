@@ -1,0 +1,113 @@
+{
+  "welcome": "Witaj w {{botName}}! Jestem gotowy do pomocy.",
+  "commands": {
+    "ping": {
+      "description": "Sprawdź, czy bot jest online i zmierz czas odpowiedzi.",
+      "response": "Pong! Opóźnienie: {{latency}}ms"
+    },
+    "eval": {
+      "description": "Wykonaj kod JavaScript (tylko właściciel).",
+      "success": "Kod wykonany pomyślnie:\n```js\n{{result}}\n```",
+      "error": "Błąd podczas wykonywania kodu:\n```js\n{{error}}\n```"
+    },
+    "reload": {
+      "description": "Przeładuj konkretną komendę (tylko właściciel).",
+      "success": "Pomyślnie przeładowano komendę: {{commandName}}",
+      "error": "Nie udało się przeładować komendy: {{commandName}}"
+    },
+    "setlanguage": {
+      "description": "Ustaw język komend gildii (tylko administrator).",
+      "success": "Język ustawiony na {{language}}."
+    },
+    "setpremium": {
+      "description": "Ustaw status premium dla tej gildii (tylko administrator).",
+      "success": "Status premium ustawiony pomyślnie! Wygasa dnia {{expiration}}.",
+      "alreadyPremium": "Ta gildia ma już status premium do {{expiration}}.",
+      "invalidDuration": "Nieprawidłowy format czasu. Użyj formatu jak: 30d, 1w, 1m, 1y"
+    },
+    "removepremium": {
+      "description": "Usuń status premium z tej gildii (tylko administrator).",
+      "success": "Status premium usunięty pomyślnie.",
+      "notPremium": "Ta gildia nie ma statusu premium."
+    },
+    "checkpremium": {
+      "description": "Sprawdź status premium dla tej gildii.",
+      "premium": "Ta gildia ma status premium do {{expiration}}.",
+      "notPremium": "Ta gildia nie ma statusu premium.",
+      "expired": "Status premium tej gildii wygasł dnia {{expiration}}."
+    },
+    "premium": {
+      "generate": {
+        "description": "Wygeneruj kod premium (tylko administrator).",
+        "success": "Kod premium wygenerowany: `{{code}}`\nCzas trwania: {{duration}}\nWygasa: {{expires}}\nMaksymalne użycia: {{maxUses}}",
+        "invalidDuration": "Nieprawidłowy format czasu. Użyj formatu jak: 30d, 1w, 1m, 1y"
+      },
+      "addserver": {
+        "description": "Dodaj premium do konkretnego serwera (tylko administrator).",
+        "success": "Premium dodane do serwera {{guildId}} na {{duration}} (wygasa: {{expiration}}).",
+        "alreadyPremium": "Serwer {{guildId}} ma już premium do {{expiration}}.",
+        "invalidGuildId": "Podano nieprawidłowe ID gildii.",
+        "invalidDuration": "Nieprawidłowy format czasu. Użyj formatu jak: 30d, 1w, 1m, 1y"
+      },
+      "listcode": {
+        "description": "Wyświetl wszystkie kody premium (tylko administrator).",
+        "noCodes": "Nie znaleziono kodów premium.",
+        "header": "**Kody Premium:**\n\n",
+        "codeItem": "**Kod:** `{{code}}`\n**Czas trwania:** {{duration}}\n**Użycia:** {{usedCount}}/{{maxUses}}\n**Wygasa:** {{expires}}\n**Utworzone przez:** <@{{createdBy}}>\n\n",
+        "expired": "~~WYGASŁ~~"
+      },
+      "listserver": {
+        "description": "Wyświetl wszystkie serwery premium (tylko administrator).",
+        "noServers": "Nie znaleziono serwerów premium.",
+        "header": "**Serwery Premium:**\n\n",
+        "serverItem": "**ID Serwera:** {{guildId}}\n**Wygasa:** {{expiration}}\n**Pozostały czas:** {{timeRemaining}}\n\n"
+      },
+      "removecode": {
+        "description": "Usuń kod premium (tylko administrator).",
+        "success": "Kod premium `{{code}}` został usunięty.",
+        "notFound": "Kod premium `{{code}}` nie został znaleziony.",
+        "invalidCode": "Podaj prawidłowy kod do usunięcia."
+      },
+      "removeserver": {
+        "description": "Usuń premium z konkretnego serwera (tylko administrator).",
+        "success": "Premium usunięte z serwera {{guildId}}.",
+        "notPremium": "Serwer {{guildId}} nie ma statusu premium.",
+        "invalidGuildId": "Podano nieprawidłowe ID gildii."
+      },
+      "redeem": {
+        "description": "Zrealizuj kod premium.",
+        "success": "Kod premium zrealizowany pomyślnie! Ten serwer ma teraz premium na {{duration}}.",
+        "invalidCode": "Nieprawidłowy lub wygasły kod premium.",
+        "alreadyUsed": "Już użyłeś tego kodu.",
+        "maxUsesReached": "Ten kod osiągnął maksymalną liczbę użyć.",
+        "codeExpired": "Ten kod wygasł.",
+        "provideCode": "Podaj kod premium do zrealizowania."
+      }
+    },
+    "premium-add-server": {
+      "description": "Dodaj premium do konkretnego serwera (tylko administrator)."
+    },
+    "premium-list-server": {
+      "description": "Wyświetl wszystkie serwery premium (tylko administrator)."
+    },
+    "premium-remove-code": {
+      "description": "Usuń kod premium (tylko administrator)."
+    },
+    "premium-remove-server": {
+      "description": "Usuń premium z konkretnego serwera (tylko administrator)."
+    }
+  },
+  "errors": {
+    "generic": "Wystąpił nieoczekiwany błąd. Spróbuj ponownie później.",
+    "noPermission": "Nie masz uprawnień do użycia tej komendy.",
+    "invalidInput": "Podano nieprawidłowe dane wejściowe. Sprawdź składnię komendy.",
+    "rateLimit": "Jesteś ograniczany szybkością. Poczekaj chwilę i spróbuj ponownie.",
+    "notFound": "{{resource}} nie znaleziono."
+  },
+  "general": {
+    "loading": "Ładowanie {{resource}}...",
+    "success": "{{resource}} załadowano pomyślnie!",
+    "botReady": "{{botName}} jest online i gotowy!",
+    "languageChanged": "Język zmieniony na {{language}}."
+  }
+}

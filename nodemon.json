@@ -1,0 +1,19 @@
+{
+  "watch": [
+    "src/**/*.{js,json}",
+    "languages/**/*.json",
+    "config.json",
+    "cluster.js"
+  ],
+  "ext": "js,json",
+  "ignore": ["node_modules/**", "logs/**", "**/*.log"],
+  "exec": "node --expose-gc --max-old-space-size=512 cluster.js",
+  "restartable": "rs",
+  "colours": true,
+  "verbose": true,
+  "delay": "1500",
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "signal": "SIGTERM"
+}

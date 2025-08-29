@@ -1,0 +1,113 @@
+{
+  "welcome": "Welcome to {{botName}}! I'm ready to assist you.",
+  "commands": {
+    "ping": {
+      "description": "Check if the bot is online and measure response time.",
+      "response": "Pong! Latency: {{latency}}ms"
+    },
+    "eval": {
+      "description": "Execute JavaScript code (owner only).",
+      "success": "Code executed successfully:\n```js\n{{result}}\n```",
+      "error": "Error executing code:\n```js\n{{error}}\n```"
+    },
+    "reload": {
+      "description": "Reload a specific command (owner only).",
+      "success": "Successfully reloaded command: {{commandName}}",
+      "error": "Failed to reload command: {{commandName}}"
+    },
+    "setlanguage": {
+      "description": "Set the language for guild commands (admin only).",
+      "success": "Language set to {{language}}."
+    },
+    "setpremium": {
+      "description": "Set premium status for this guild (admin only).",
+      "success": "Premium status set successfully! Expires on {{expiration}}.",
+      "alreadyPremium": "This guild already has premium status until {{expiration}}.",
+      "invalidDuration": "Invalid duration format. Use format like: 30d, 1w, 1m, 1y"
+    },
+    "removepremium": {
+      "description": "Remove premium status from this guild (admin only).",
+      "success": "Premium status removed successfully.",
+      "notPremium": "This guild doesn't have premium status."
+    },
+    "checkpremium": {
+      "description": "Check premium status for this guild.",
+      "premium": "This guild has premium status until {{expiration}}.",
+      "notPremium": "This guild doesn't have premium status.",
+      "expired": "This guild's premium status expired on {{expiration}}."
+    },
+    "premium": {
+      "generate": {
+        "description": "Generate a premium code (admin only).",
+        "success": "Premium code generated: `{{code}}`\nDuration: {{duration}}\nExpires: {{expires}}\nMax uses: {{maxUses}}",
+        "invalidDuration": "Invalid duration format. Use format like: 30d, 1w, 1m, 1y"
+      },
+      "addserver": {
+        "description": "Add premium to a specific server (admin only).",
+        "success": "Premium added to server {{guildId}} for {{duration}} (expires: {{expiration}}).",
+        "alreadyPremium": "Server {{guildId}} already has premium until {{expiration}}.",
+        "invalidGuildId": "Invalid guild ID provided.",
+        "invalidDuration": "Invalid duration format. Use format like: 30d, 1w, 1m, 1y"
+      },
+      "listcode": {
+        "description": "List all premium codes (admin only).",
+        "noCodes": "No premium codes found.",
+        "header": "**Premium Codes:**\n\n",
+        "codeItem": "**Code:** `{{code}}`\n**Duration:** {{duration}}\n**Uses:** {{usedCount}}/{{maxUses}}\n**Expires:** {{expires}}\n**Created by:** <@{{createdBy}}>\n\n",
+        "expired": "~~EXPIRED~~"
+      },
+      "listserver": {
+        "description": "List all premium servers (admin only).",
+        "noServers": "No premium servers found.",
+        "header": "**Premium Servers:**\n\n",
+        "serverItem": "**Server ID:** {{guildId}}\n**Expires:** {{expiration}}\n**Time Remaining:** {{timeRemaining}}\n\n"
+      },
+      "removecode": {
+        "description": "Remove a premium code (admin only).",
+        "success": "Premium code `{{code}}` has been removed.",
+        "notFound": "Premium code `{{code}}` not found.",
+        "invalidCode": "Please provide a valid code to remove."
+      },
+      "removeserver": {
+        "description": "Remove premium from a specific server (admin only).",
+        "success": "Premium removed from server {{guildId}}.",
+        "notPremium": "Server {{guildId}} doesn't have premium status.",
+        "invalidGuildId": "Invalid guild ID provided."
+      },
+      "redeem": {
+        "description": "Redeem a premium code.",
+        "success": "Premium code redeemed successfully! This server now has premium for {{duration}}.",
+        "invalidCode": "Invalid or expired premium code.",
+        "alreadyUsed": "You have already used this code.",
+        "maxUsesReached": "This code has reached its maximum uses.",
+        "codeExpired": "This code has expired.",
+        "provideCode": "Please provide a premium code to redeem."
+      }
+    },
+    "premium-add-server": {
+      "description": "Add premium to a specific server (admin only)."
+    },
+    "premium-list-server": {
+      "description": "List all premium servers (admin only)."
+    },
+    "premium-remove-code": {
+      "description": "Remove a premium code (admin only)."
+    },
+    "premium-remove-server": {
+      "description": "Remove premium from a specific server (admin only)."
+    }
+  },
+  "errors": {
+    "generic": "An unexpected error occurred. Please try again later.",
+    "noPermission": "You don't have permission to use this command.",
+    "invalidInput": "Invalid input provided. Please check the command syntax.",
+    "rateLimit": "You're being rate-limited. Please wait a moment and try again.",
+    "notFound": "{{resource}} not found."
+  },
+  "general": {
+    "loading": "Loading {{resource}}...",
+    "success": "{{resource}} loaded successfully!",
+    "botReady": "{{botName}} is online and ready!",
+    "languageChanged": "Language changed to {{language}}."
+  }
+}

@@ -1,0 +1,52 @@
+## Node.js
+
+node_modules/
+package-lock.json
+
+## Sensitive files
+
+config.json
+.env
+
+## Logs
+
+command-hash.txt
+logs/
+*.log
+.log.
+
+## Editor and OS files
+
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+## Build artifacts
+
+dist/
+build/
+
+## MongoDB local data
+
+data/
+
+logs/
+*.log
+.log.
+
+## Editor and OS files
+
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+## Build artifacts
+
+dist/ 
+build/
+
+## MongoDB local data
+
+data/

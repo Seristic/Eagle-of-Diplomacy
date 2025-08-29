@@ -1,0 +1,49 @@
+{
+  "name": "discordjs-v14-bot-template",
+  "version": "1.1.0",
+  "description": "A modern, scalable Discord bot template built with Discord.js v14, featuring premium system, performance monitoring, MongoDB, multi-language support, and robust error handling.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon --exec \"node --expose-gc --max-old-space-size=512 bot.js\"",
+    "dev:simple": "nodemon --exec \"node --expose-gc --max-old-space-size=512 bot.js\"",
+    "dev:cluster": "nodemon --exec \"node --expose-gc --max-old-space-size=512 cluster.js\"",
+    "deploy": "node deploy-commands.js",
+    "deploy:global": "node scripts/deployGlobal.js",
+    "deploy:guild": "node scripts/deployGuild.js",
+    "destroy:global": "node scripts/destroyGlobal.js",
+    "destroy:guild": "node scripts/destroyGuild.js",
+    "logs": "tail -f logs/bot-$(date +%Y-%m-%d).log",
+    "clean": "rm -rf logs/*.log",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Seristic/DiscordJS-v14-Bot-Template.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Seristic/DiscordJS-v14-Bot-Template/issues"
+  },
+  "homepage": "https://github.com/Seristic/DiscordJS-v14-Bot-Template#readme",
+  "dependencies": {
+    "ascii-table": "^0.0.9",
+    "chalk": "^4.1.2",
+    "chokidar": "^4.0.3",
+    "discord-hybrid-sharding": "^2.2.6",
+    "discord-webhook-node": "^1.1.8",
+    "discord.js": "^14.22.1",
+    "figlet": "^1.8.2",
+    "i18next": "^25.4.2",
+    "i18next-fs-backend": "^2.6.0",
+    "mongoose": "^8.18.0",
+    "winston": "^3.17.0",
+    "winston-daily-rotate-file": "^5.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
